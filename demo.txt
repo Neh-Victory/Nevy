@@ -1,0 +1,8 @@
+GIT is the first must learn skill
+I love git 
+git is the foundation for software development
+
+checking version control system
+
+git status
+git add .
